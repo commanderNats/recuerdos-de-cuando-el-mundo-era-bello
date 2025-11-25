@@ -1,0 +1,27 @@
+
+#root {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding:px;
+  text-align: center;
+  color:#F7717D;
+  background: linear-gradient(60deg, #0a2e57, #eb3f81, #f7d9d9);
+
+}
+
+.larry_pic{
+  width: 600px;
+  display: block;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
